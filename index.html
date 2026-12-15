@@ -1,7 +1,62 @@
 <!doctype html>
-<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#aa95f6"><meta name="description" content="Un quiz ludique pour découvrir Matthieu 9 à 15."><title>Le grand quiz biblique — Matthieu 9 à 15</title><link rel="stylesheet" href="style.css?v=2"></head>
-<body><header class="top"><a class="brand" href="#accueil"><span class="brand-icon">✦</span> Le grand quiz biblique</a><a class="top-link" href="#quiz">Jouer maintenant <span>↘</span></a></header>
-<main><section class="intro" id="accueil"><div class="hero-content"><span class="pill"><i></i> SPÉCIAL MATTHIEU 9 À 15</span><h1>Prêt·e à<br>relever le <em>défi ?</em></h1><p class="lead">Des guérisons aux paraboles, jusqu’à Pierre sur les eaux : jouons et découvrons ensemble le progrès dans la foi.</p><a id="start" class="primary" href="#quiz">C’est parti ! <span>✦</span></a><p class="hero-note">22 questions · Sans chrono · À votre rythme</p></div><div class="scroll-hint">DÉFILE POUR JOUER <span>↓</span></div></section>
-<section id="quiz" class="quiz"><div class="quiz-heading"><div><p class="eyebrow">TON PARCOURS BIBLIQUE</p><h2>Matthieu <span>9 — 15</span></h2></div><button id="reset" class="reset">↻ Recommencer</button></div><div class="progress-line"><div id="bar"></div></div><div class="progress-meta"><span id="counter"></span><span>À ton rythme ✨</span></div><div id="content"></div><div class="controls"><button id="prev" class="secondary">← Retour</button><button id="next" class="primary">Suivant <span>→</span></button></div></section>
-<section id="finish" class="finish" hidden><span class="finish-star">✦</span><p class="eyebrow">BRAVO, C’EST TERMINÉ !</p><h2>Chaque réponse<br>te fait <em>avancer.</em></h2><p id="summary" class="lead"></p><button id="answers" class="primary">Découvrir le corrigé <span>↓</span></button><div id="answer-list"></div></section></main><footer><span>✦ Le grand quiz biblique</span><span>Relire · Comprendre · Avancer</span></footer><script src="app.js?v=3"></script></body></html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#aa95f6">
+  <meta name="description" content="Un quiz ludique pour découvrir Matthieu 9 à 15.">
+  <title>Le grand quiz biblique — Matthieu 9 à 15</title>
+  <link rel="stylesheet" href="style.css?v=3">
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="#accueil"><span class="brand-icon" aria-hidden="true">✦</span> Le grand quiz biblique</a>
+    <a class="top-link" href="#quiz">Jouer maintenant <span aria-hidden="true">↘</span></a>
+  </header>
 
+  <main>
+    <section class="intro" id="accueil">
+      <div class="hero-content">
+        <span class="pill"><i></i> SPÉCIAL MATTHIEU 9 À 15</span>
+        <h1>Prêt·e à<br>relever le <em>défi ?</em></h1>
+        <p class="lead">Des guérisons aux paraboles, jusqu’à Pierre sur les eaux : jouons et découvrons ensemble le progrès dans la foi.</p>
+        <a id="start" class="primary" href="#quiz">C’est parti ! <span aria-hidden="true">✦</span></a>
+        <p class="hero-note"><span data-count>22</span> questions · Sans chrono · À ton rythme</p>
+      </div>
+      <div class="scroll-hint" aria-hidden="true">DÉFILE POUR JOUER <span>↓</span></div>
+    </section>
+
+    <section id="quiz" class="quiz">
+      <div class="quiz-heading">
+        <div>
+          <p class="eyebrow">TON PARCOURS BIBLIQUE</p>
+          <h2>Matthieu <span>9 — 15</span></h2>
+        </div>
+        <button id="reset" class="reset" type="button">↻ Recommencer</button>
+      </div>
+      <div class="progress-line" aria-hidden="true"><div id="bar"></div></div>
+      <div class="progress-meta"><span id="counter"></span><span>À ton rythme ✨</span></div>
+      <div id="content"></div>
+      <div class="controls">
+        <button id="prev" class="secondary" type="button">← Retour</button>
+        <button id="next" class="primary" type="button">Suivant <span>→</span></button>
+      </div>
+    </section>
+
+    <section id="finish" class="finish" hidden>
+      <span class="finish-star" aria-hidden="true">✦</span>
+      <p class="eyebrow">BRAVO, C’EST TERMINÉ !</p>
+      <h2>Chaque réponse<br>te fait <em>avancer.</em></h2>
+      <p id="summary" class="lead"></p>
+      <div class="finish-actions">
+        <button id="answers" class="primary" type="button">Découvrir le corrigé <span>↓</span></button>
+        <button id="replay" class="secondary" type="button">↻ Rejouer</button>
+      </div>
+      <div id="answer-list" hidden></div>
+    </section>
+  </main>
+
+  <footer><span>✦ Le grand quiz biblique</span><span>Relire · Comprendre · Avancer</span></footer>
+  <script src="app.js?v=4"></script>
+</body>
+</html>
